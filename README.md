@@ -10,8 +10,14 @@ Quick tests to run on a vision-language model (VLM) before you trust it. Each to
 Every tool may answer "not decided". It says so when your data cannot carry an answer.
 
 ```bash
-git clone <this repository> && cd vlm-reality-check/serving-check && pip install .
+git clone https://github.com/WaelSonics/vlm-reality-check.git && cd vlm-reality-check/serving-check && pip install .
 serving-check --help
 ```
 
 Exit codes are the same in every tool: 0 and 1 are the two answers, 2 is "not decided", 3 is an error. So they work in a CI job.
+
+## Early version
+
+Two tools so far, and neither has judged a real VLM yet. Each tool's page says what was tested and what was not. If you try one on your own model, please open an issue with the report, above all when the verdict looks wrong.
+
+Licence: [Apache 2.0](LICENSE).
