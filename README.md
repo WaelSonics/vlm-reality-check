@@ -1,4 +1,4 @@
-# vlm-litmus
+# vlm-reality-check
 
 Quick tests to run on a vision-language model (VLM) before you trust it. Each tool answers one question, lives in its own folder and installs alone.
 
@@ -10,7 +10,7 @@ Quick tests to run on a vision-language model (VLM) before you trust it. Each to
 Every tool may answer "not decided". It says so when your data cannot carry an answer.
 
 ```bash
-git clone <this repository> && cd vlm-litmus/serving-check && pip install .
+git clone <this repository> && cd vlm-reality-check/serving-check && pip install .
 serving-check --help
 ```
 
