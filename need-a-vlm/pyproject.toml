@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "need-a-vlm"
+version = "0.1.0"
+description = "Does your fixed question about pictures need a vision-language model, or is a small model enough?"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "Pillow", "scikit-learn>=1.0"]
+
+[project.optional-dependencies]
+model = ["torch", "transformers>=4.49"]
+test = ["pytest"]
+
+[project.scripts]
+need-a-vlm = "need_a_vlm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
