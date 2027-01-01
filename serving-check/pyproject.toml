@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "serving-check"
+version = "0.1.0"
+description = "Does your server read pictures as well as the model can?"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10.1"]
+
+[project.optional-dependencies]
+reference = ["transformers>=5.0", "torch", "torchvision", "accelerate"]
+test = ["pytest"]
+
+[project.scripts]
+serving-check = "serving_check.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/serving_check"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
